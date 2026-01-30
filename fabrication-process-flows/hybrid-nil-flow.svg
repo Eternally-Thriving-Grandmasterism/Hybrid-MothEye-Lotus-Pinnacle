@@ -1,0 +1,58 @@
+<svg width="1200" height="450" viewBox="0 0 1200 450" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="450" fill="#f8f9fa"/>
+
+  <!-- Title -->
+  <text x="600" y="50" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#1a3c34">
+    Hybrid Moth-Eye + Lotus Roll-to-Roll UV-NIL Process Flow
+  </text>
+
+  <!-- Step 1: Dual-Scale Master -->
+  <rect x="40" y="100" width="240" height="160" rx="12" fill="#e6f3f0" stroke="#1a3c34" stroke-width="2"/>
+  <text x="160" y="125" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a3c34">1. Dual-Scale Master</text>
+  <text x="160" y="155" font-family="Arial" font-size="14" text-anchor="middle">Si/Ni shim: moth-eye nano (200–300 nm)</text>
+  <text x="160" y="175" font-family="Arial" font-size="14" text-anchor="middle">+ lotus micro papillae (10–20 μm)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="280" y1="180" x2="380" y2="180" stroke="#1a3c34" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Resin Coating -->
+  <rect x="410" y="100" width="240" height="160" rx="12" fill="#e6f3f0" stroke="#1a3c34" stroke-width="2"/>
+  <text x="530" y="125" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a3c34">2. Resin Coating</text>
+  <text x="530" y="155" font-family="Arial" font-size="14" text-anchor="middle">R2R web (PET/PC) → UV resin coat</text>
+
+  <!-- Arrow 2 -->
+  <line x1="650" y1="180" x2="750" y2="180" stroke="#1a3c34" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Multi-Level Imprint -->
+  <rect x="780" y="100" width="240" height="160" rx="12" fill="#e6f3f0" stroke="#1a3c34" stroke-width="2"/>
+  <text x="900" y="125" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a3c34">3. Multi-Level Imprint</text>
+  <text x="900" y="155" font-family="Arial" font-size="14" text-anchor="middle">Nano imprint (soft) → cure → micro imprint</text>
+  <text x="900" y="175" font-family="Arial" font-size="14" text-anchor="middle">UV cure under pressure</text>
+
+  <!-- Arrow 3 -->
+  <line x1="1020" y1="180" x2="1120" y2="180" stroke="#1a3c34" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: Demold + Hydrophobic Lotus Coat -->
+  <rect x="900" y="280" width="240" height="140" rx="12" fill="#e6f3f0" stroke="#1a3c34" stroke-width="2"/>
+  <text x="1020" y="305" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#1a3c34">4. Demold & Lotus Coat</text>
+  <text x="1020" y="335" font-family="Arial" font-size="14" text-anchor="middle">Separate → fluorosilane / wax / silica spray</text>
+  <text x="1020" y="355" font-family="Arial" font-size="14" text-anchor="middle">Cure → nanotube-like low-energy layer</text>
+
+  <!-- Output -->
+  <ellipse cx="1150" cy="380" rx="90" ry="45" fill="#d4f4e2" stroke="#1a3c34" stroke-width="3"/>
+  <text x="1150" y="375" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#1a3c34">Hybrid AR +</text>
+  <text x="1150" y="395" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#1a3c34">Self-Cleaning Surface</text>
+
+  <!-- Bottom note -->
+  <text x="600" y="430" font-family="Arial" font-size="14" text-anchor="middle" fill="#555">
+    Continuous R2R → scalable, low-waste, for solar / optics / Mars / MercyOS eternal clean & light capture
+  </text>
+
+  <!-- Arrow defs -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1a3c34"/>
+    </marker>
+  </defs>
+</svg>
